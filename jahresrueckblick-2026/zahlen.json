@@ -1,0 +1,117 @@
+{
+ "_quelle": "BAFA-Zuwendungsbescheide und KfW-Bestätigungen zum Antrag aus den Projektordnern (SharePoint), ausgewertet am 24.12.2026. Nur aggregierte Werte.",
+ "titelzeitraum": "Seit 2024",
+ "jahre": [
+  {
+   "jahr": "2024",
+   "zuschuss": 5156406,
+   "kredit": 81233046
+  },
+  {
+   "jahr": "2025",
+   "zuschuss": 5449631,
+   "kredit": 83482009
+  },
+  {
+   "jahr": "2026*",
+   "zuschuss": 7768663,
+   "kredit": 181307888
+  }
+ ],
+ "aktuell": {
+  "label": "2026*",
+  "zuschuss": 7768663,
+  "zusagen": 815,
+  "em": {
+   "betrag": 6150617,
+   "n": 455
+  },
+  "heizung": {
+   "betrag": 1376296,
+   "n": 9
+  },
+  "isfp": {
+   "betrag": 241750,
+   "n": 351
+  },
+  "sonst": {
+   "betrag": 0,
+   "n": 0
+  },
+  "kredit": {
+   "betrag": 181307888,
+   "n": 544,
+   "we": 1403,
+   "neubau": {
+    "betrag": 158003807,
+    "n": 521,
+    "we": 1238
+   },
+   "sanierung": {
+    "betrag": 23304081,
+    "n": 23,
+    "we": 165
+   }
+  },
+  "summe": 189076551,
+  "gross": {
+   "n": 38,
+   "betrag": 114890000
+  }
+ },
+ "gesamt": {
+  "label": "Seit 2024",
+  "zuschuss": 18374700,
+  "zusagen": 2859,
+  "em": {
+   "betrag": 14980082,
+   "n": 1302
+  },
+  "heizung": {
+   "betrag": 1754312,
+   "n": 31
+  },
+  "isfp": {
+   "betrag": 1445100,
+   "n": 1518
+  },
+  "sonst": {
+   "betrag": 195206,
+   "n": 8
+  },
+  "kredit": {
+   "betrag": 346022943,
+   "n": 1182,
+   "we": 2699,
+   "neubau": {
+    "betrag": 297486962,
+    "n": 1102,
+    "we": 2341
+   },
+   "sanierung": {
+    "betrag": 48535981,
+    "n": 80,
+    "we": 358
+   }
+  },
+  "summe": 364397643,
+  "gross": {
+   "n": 82,
+   "betrag": 206418155
+  }
+ },
+ "arbeitstage": 245,
+ "gross_schwelle": 1000000,
+ "aussage": "Mehr als die Hälfte davon allein in diesem Jahr: Zuschüsse plus 43 Prozent, Förderkredite mehr als verdoppelt.",
+ "fussnote": "* Zuschüsse: Anträge bis 17.12.2026, zugesagte Höchstbeträge laut Zuwendungsbescheid des BAFA. Förderkredite: Kredithöchstbeträge aus unseren KfW-Bestätigungen zum Antrag bis 22.12.2026 (Neubau 296 bis 300, Sanierung zum Effizienzhaus 261). Die Kreditzusage erteilt die KfW über die Hausbank. Ohne Heizungszuschüsse der KfW und ohne Nichtwohngebäude-Kredite.",
+ "kennzahlen": [
+  {
+   "wert": "815",
+   "text": "Zuwendungsbescheide vom BAFA für Anträge aus diesem Jahr"
+  },
+  {
+   "wert": "1.403",
+   "text": "Wohneinheiten, für die wir einen Förderkredit der KfW bestätigt haben"
+  }
+ ]
+}
